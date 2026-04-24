@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <!-- 1. Crea un documento html e dai il titolo al documento -->
+    <title>Progetto Studente</title>
+</head>
+<body>
+    <div>
+        <!-- 2. lista stilizzata: 
+            - creare una lista con 4 elementi
+            - il secondo e il quarto devono avere bordo,colore,sfondo e font diversi
+        -->
+        <ul class="lista">
+            <li>Primo Elemento</li>
+            <li>Secondo Elemento</li>
+            <li>Terzo Elemento</li>
+            <li>Quarto Elemento</li>
+        </ul>
+        <!-- 3. pulsante con effetto hover
+            - realizzare un link con classe btn che si comporta come un pulsante
+            - cambia stile quando il mouse ci passa sopra 
+        -->
+        <a href="https://www.w3schools.com/CSSref/sel_hover.php" class="btn">clicca qui</a>
+        <!-- 4. Card centrata -->
+        <div class="container">
+            <div class="card">
+                <h2 class="card-title">Titolo Card</h2>
+                <p class="card-description">
+                    Questa è una breve descrizione della card. Serve a spiegare il contenuto
+                    in modo chiaro e sintetico.
+                </p>
+            <div class="card-price">€ 49,99</div>
+        </div>
+    </div>
+    <!-- 5.Evidenziazione Input con Focus
+        due campi input (testo e password) che mostrano un bordo colorato quando ricevono
+        focus.
+    -->
+    <form >
+        <label for="testo">Testo:</label><br>
+        <input type="text" class="testo"  name="testo"><br><br>
+        <label for="password">Password:</label><br>
+        <input type="text"  class="password" name="password">
+    </form>
+
+    <!-- 6. contatore
+        - mostrare un numero in pagina che aumenta ad ogni clic di un pulsante.
+    -->
+    <div id="script">
+        <h3>contatore</h3>
+        <p id="contatore">Il numero di click: </p>
+        <button id="btn">Aggiorna</button>
+        
+    </div>
+
+
+    <!-- 7. Modal di avviso: 
+        un pulsante che apre un’area sovrapposta 
+        semi-trasparente con un messaggio e
+        pulsante di chiusura.-->
+        <!-- Attivare/disattivare la modale -->
+        <br><button id="myBtn">Apri modale</button>
+        <div id="myModal" class="modal">
+            <div class="modal-content">
+                <span class="close">
+                    <p>Some text in the modal...</p>
+                </span>
+            </div>
+        </div>
+        
+        <!-- 8. Dati Oggetto in frase
+        Richiesto: prendere un oggetto JS 
+        e mostrarne le proprietà in una frase strutturata-->
+        <div class="myObj">
+        
+        </div>
+
+
+        <div>
+            <!-- 9.Aggiunta Elementi Lista
+            Richiesto: campo di testo + pulsante; 
+            ad ogni invio aggiungere una voce alla lista.-->
+            <input type="text" id="inputText" placeholder="Inserisci un elemento"/>
+            
+            
+            <button  id="addBtn">Aggiungi</button>
+            <ul id="lista"></ul>
+
+
+        </div>
+        <!-- 10. Validazione Lunghezza Testoù
+        Richiesto: se il testo è più corto di una soglia, 
+        mostrare un messaggio di errore sotto l’input.-->
+        <div>
+            <input type="text" name="" id="myInput">
+            <br><button class = "anotherBtn">Aggiungi il testo</button>
+        </div>
+        <script src="./contatore.js"></script>
+        <script src="./modal.js"></script>
+        <script src="./object.js"></script>
+        <script src="./aggiungiElementi.js"></script>
+        <script src="./lunghezzaTesto.js"></script>
+    </div>
+</body>
+</html>

@@ -1,0 +1,103 @@
+.navbar{
+    /* Definisco posizione della navbar come fissata in alto */
+    position: fixed;
+    top: 0;
+    left: 0;
+    /* definsico larghezza della navbar */
+    width: 100%;
+    padding: 15px 20px;
+    /* Definisco colore di background */
+    background-color: #111111;
+    /* Definisco colore per eventuale testo nella navbar */
+    color: white;
+    /* Definisco il flexbox */
+    display: flex;
+    /* Giustifico il contenuto degli elementi creando spazio in mezzo a loro; in questo modo il logo sarà a sinistra e le icone a destra  */
+    justify-content: space-between;
+    /* allineo gli elementi al centro */
+    align-items: center;
+}
+
+
+.icons{
+    /* Levo lo stile lista-like: levo sia i bullet point che qualsiasi altra numerazione delle liste e anche il tipo di incalessamento degli elementi  */
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+}
+
+.icons li{
+    margin: 0 15px;
+    
+}
+
+#container{
+    background-color: #36adc8;
+    /* color: white; */
+    border: 1px solid black;
+    width: 300px;
+    margin: 23px;
+    padding: 33px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+#container div{
+    background-color: white;
+    border: 1px solid black;
+    border-radius: 3px;
+    margin: 13px;
+    padding: 15px;
+    font-weight: bold;
+    /* display: flex;
+    justify-content: center;
+    align-items: baseline; */
+}
+
+
+.sidebar{
+    background-color: #f1f1f1;
+    left: 0;
+    width: 200px;
+    margin: 0px;
+    padding: 0px;
+    position: fixed;
+    height: 100%;
+    overflow: auto;
+    
+}
+
+.sidebar a{
+    display: block;
+    color: black;
+    padding: 2px;
+    text-decoration: none;
+}
+
+.sidebar a.active{
+    background-color: #04AA6D ;
+}
+
+
+/* #div-container{
+    background-color: #36adc8;
+    
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    
+}
+
+.box{
+    background-color: white;
+    color: black;
+    padding: 22px;
+} */
+
+.btn-arrowFun{
+    background-color: #04AA6D;
+}

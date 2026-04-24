@@ -1,0 +1,26 @@
+#app {
+    background-color: lightgray;
+    box-shadow: 0 4px 8px 0 rgba(9, 0, 0, 0.2);
+    border-radius: 10px;
+    border: 0px solid black;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align:center;
+
+}
+
+.card {
+    background-color: #f9f9f9;
+    width: 400px;
+    border: 1px solid black;
+    border-radius: 8px;
+    padding: 20px;
+}
+
+.container{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}

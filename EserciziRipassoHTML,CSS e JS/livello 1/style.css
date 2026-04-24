@@ -1,0 +1,130 @@
+body{
+    background-color: brown;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.lista li:nth-child(2){
+    background-color: rgb(103, 9, 9);
+    color: black;
+    border: 2px solid gold;
+    font-weight: bold;
+}
+
+.lista li:nth-child(4){
+    background-color: rgb(9, 9, 108);
+    color: red;
+    border: 2px solid green;
+    font-weight: lighter;
+}
+
+.btn:hover{
+    background-color: yellow;
+    font-size: 18px;
+}
+
+.container{
+    width: 400px;
+    margin: 50px auto;
+}
+
+.card{
+    background-color: whitesmoke;
+    padding: 20px;
+    border: 2px solid black;
+    border-radius: 8px;
+
+}
+
+.card-title{
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+
+/* Descrizione */
+.card-description {
+  margin-bottom: 15px;
+  color: #555;
+}
+
+/* Area prezzo */
+.card-price {
+  font-weight: bold;
+  font-size: 1.2rem;
+  color: #000;
+}
+
+
+.testo:focus{
+    background-color: yellow;
+}
+.password:focus{
+    background-color: aquamarine;
+}
+
+h3{
+    color: #c9c9d9d4;
+    font-size: large;
+    font-weight: 700;
+    text-align: center;
+}
+
+/* #script{
+    display: flex;
+    justify-content: center;
+} */
+#contatore{
+    font-weight: bold;
+    text-align: center;
+}
+
+#btn{
+    background-color: blue;
+
+    border: 1px solid black;
+    border-radius:44px ;
+    box-shadow: 2px 2px black;
+    font-weight: bold;
+    width: 100px;
+    height: 25px;
+
+}
+
+
+.modal{
+    /* nasconde il contenuto della modale di default */
+    display: none; 
+    /* Stabilisce la poiszione del testo della modale  */
+    position: absolute;
+    z-index: 1;
+    left: 0;
+    right: 0;
+    width: 100%;
+    height: 100%;
+    overflow: auto; /*Abilita lo scroll*/
+    background-color: rgb(0,0,0);
+    background-color: rgba(0,0,0,0.4);
+}
+
+.modal-content{
+    background-color: #fefefe;
+    margin: 15% auto;
+    padding: 20px;
+    border: 1px solid #888; 
+    width: 80%;
+
+
+}
+
+.close{
+    color: #aaa;
+    float: right;
+    font-size: 28px;
+    font-weight: bold;
+}
+
+.close:hover,
+.close:focus {
+    color: black;
+    text-decoration: none;
+    cursor: pointer;
+}

@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="stylesheet.css">
+    <title>Livello 2 Esercizi</title>
+</head>
+
+<body>
+    <div id="root">
+        <h1>Livello 2</h1>
+        <!-- 11. Header con Flexbox 
+        Richiesto: barra superiore con logo a sinistra e gruppo di icone a destra.-->
+
+        <nav class="navbar">
+            <div class="logo">Logo</div>
+            <ul class="icons">
+                <li>🔔</li>
+                <li>⚙️</li>
+                <li>👤</li>
+            </ul>
+
+
+        </nav>
+        <!-- 12. Tre card uguali in riga 
+        Richiesto: tre card affiancate di uguale larghezza dentro un contenitore.
+        -->
+        <div id="container">
+            <div>Item1</div>
+            <div>Item2</div>
+            <div>Item3</div>
+        </div>
+
+        <!-- 13. Layout sidebar + contenuto 
+        Richiesto: struttura a due colonne, sidebar fissa e área contenuti flessibile.-->
+        <!-- <div class="sidebar">
+            <a class="active" href="#home">Home</a>
+            <br><a href="#news">News</a>
+            <br><a href="#Contact">Contact</a>
+            <br><a href="#about">About</a>
+
+        </div> -->
+        <!--14. Box centrato assolutamente
+        Richiesto: un box posizionato al centro perfetto della viewport.-->
+        <!-- <div id="div-container">
+            <div class="box">
+
+                <div class="flexbox-header">
+                    <h3>Header</h3>
+                </div>
+                <div class="flexbox-paragraph">
+                    <p>Questo è il paragrafo</p>
+                </div>
+            </div> 
+            
+        </div> -->
+
+        <!-- 15 uso Arrow function
+        Richiesto: riscrivere una funzione in versione compatta arrow.-->
+        
+        <div>
+            <br><button class = "btn-arrowFun">Clicca qui</button>
+        </div>
+
+        <div class = "myObj">
+            <p class="output">
+
+            </p>
+        </div>
+
+        <div>
+            <p class="swap">
+
+            </p>
+            <button class = "btn-swap">Inverti i valori</button>
+            
+        </div>
+
+        <div>
+            <p class="first-array"></p>
+            <p class="second-array"></p>
+            <button class="unite">Unisci gli array</button>
+        </div>
+    </div>
+    <script>
+        const myElement = document.querySelector(".btn-arrowFun")
+        myElement.addEventListener("click", ()=>{
+            alert("Hello World!")
+        })
+    </script>
+    <script src="./destrutturazione.js"></script>
+    <script src="./scambioVariabili.js"></script>
+    <script src="./unireArray.js"></script>
+
+</body>
+
+</html>

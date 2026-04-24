@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Sasso, carta, forbice</h1>
+    <div id = "app">
+
+        <input type="text" id="msg"><br>
+        <button type="submit" onclick= "makeMove()">Clicca qui</button>
+        <p id="showText"></p>
+        <script>
+            
+            const makeMove = (rockPaperScissors = ["Rock", "Paper", "Scissor"])=>{
+            const ask = console.log(`Scegli una mossa: ${rockPaperScissors}`);
+            if (rockPaperScissors === "Rock"){
+                console.log(`L\'utente ha scelto ${rockPaperScissors[0]}`);
+            }else if (rockPaperScissors === "Paper"){
+                console.log(`L\'utente ha scelto ${rockPaperScissors[1]}`);
+
+            } else if (rockPaperScissors === "Scissor"){
+                console.log(`L\'utente ha scelto ${rockPaperScissors[2]}`)
+            }else{
+                console.log("Errore! Valore non valido.\nRiprova!")
+            };
+        };
+            let random = Math.random()
+
+            document.getElementById("app")
+        </script>
+    </div>
+</body>
+</html>

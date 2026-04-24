@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="stylesheet.css" ></link>
+    <title>Document</title>
+</head>
+
+<body>
+    <div id="app">
+        <div class="card">
+            <div class = "container">
+            
+            </div>
+        </div>
+    </div>
+        <!-- mandare a video i dati del post dell'endpoint  -->
+                <script>
+                    const url = "https://jsonplaceholder.typicode.com/posts/1";
+                    const url2 = "https://jsonplaceholder.typicode.com/users/";
+                    const url3 = "https://jsonplaceholder.typicode.com/comments/"
+                    //const div = document.querySelector("div");
+                    //fetch(url).then(resp=>resp.json()).then(post=>{
+                    //codice consumatroe ed è sempre una then; consuma il risultato di una promise
+                    //div.innerHTML = `<h2>${post.title}</h2><p>${post.body}</p>`
+                    //})
+            
+                    fetch(url).then(response => response.json())
+                    .then(res => {
+                        
+                        const ele = document.getElementById("app");
+                        console.log(ele)
+                        
+                        ele.innerHTML = `<h1>${res.title}</h1>`;
+                        ele.innerHTML += `<p>${res.body}<p>`;
+                        
+                        const userP = fetch(url2 + res.userId).then(resp => resp.json());
+                        const commenti = fetch(url3 + "?postId="+res.id).then(resp => resp.json());
+                        // Promise.all: permette di eseguire n promise tutti insieme e vengono eseguite in parallello e il risultato vengono messi in un array
+                        // È transazionale: è atomica; una sola operazione su più tabelle del database 
+                        // Quindi se salta una promise saltano tutte le altre promise insieme
+                        Promise.all([userP, commenti]).then(results=>
+                        {
+                            const user = results[0];
+                            const commenti = results[1];
+                            ele.innerHTML +=`<small>${user.name}</small>`;
+                            ele.innerHTML += "<ul>";
+                            commenti.forEach(element=>{
+
+                                ele.innerHTML +=`<li>${element.name}</li>`
+                            });
+                            ele.innerHTML +="</ul>"
+                        });
+
+                        //console.log(contents)
+                        //fetch(url2 + res.userId).then(resp => resp.json()).then(user => {
+            
+                            //ele.innerHTML += `<small>${user.name}</small>`
+                            
+                            //console.log(ele.innerHTML)
+            
+                        });
+                        
+                </script>
+</body>
+
+</html>
